@@ -1,313 +1,198 @@
-# Quick Start Guide
+# Weak Website - Security Testing Platform
 
-## Prerequisites
+![Security Warning](https://img.shields.io/badge/⚠️-EDUCATIONAL%20USE%20ONLY-red?style=for-the-badge)
+![OWASP ASVS](https://img.shields.io/badge/OWASP-ASVS%20Level%201-blue?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-Before you begin, ensure you have the following installed on your system:
+## Welcome to the Weak Website Documentation
 
-- **Docker** (version 20.0+) and **Docker Compose** (version 2.0+)
-- **Git** for cloning the repository
-- **Node.js** (version 18+) - optional, for local development
-- **curl** or **Postman** - for API testing
+The **Weak Website** is a deliberately vulnerable web application designed for cybersecurity education and penetration testing practice. This wiki provides comprehensive documentation for understanding, deploying, and exploiting the intentional security vulnerabilities.
 
-## 🚀 Launch the Application
+## 🚨 Critical Security Warning
 
-### Option 1: Docker Compose (Recommended)
+**THIS APPLICATION CONTAINS INTENTIONAL SECURITY VULNERABILITIES**
 
-1. **Clone the Repository**
+- **DO NOT** deploy in production environments
+- **DO NOT** expose to public networks
+- **USE ONLY** in isolated, controlled environments
+- **INTENDED FOR** educational and training purposes only
+
+## 📚 Documentation Structure
+
+### Getting Started
+- **[[Quick Start Guide|Quick-Start-Guide]]** - Set up and run the application
+- **[[Installation|Installation]]** - Detailed installation instructions
+- **[[Configuration|Configuration]]** - Environment and deployment configuration
+
+### Architecture & Development
+- **[[Technical Architecture|Technical-Architecture]]** - System design and technology stack
+- **[[Database Schema|Database-Schema]]** - Data models and relationships
+- **[[API Reference|API-Reference]]** - RESTful endpoints and Swagger documentation
+- **[[Development Guide|Development-Guide]]** - Contributing and development workflow
+
+### User Documentation
+- **[[User Guide|User-Guide]]** - Application features and functionality
+- **[[User Workflows|User-Workflows]]** - Common user interaction patterns
+- **[[Feature Overview|Feature-Overview]]** - Detailed feature documentation
+
+### Security & Vulnerabilities
+- **[[Vulnerability Overview|Vulnerability-Overview]]** - OWASP ASVS mapping and vulnerability categories
+- **[[Security Architecture|Security-Architecture]]** - Intentional security flaws documentation
+- **[[Threat Model|Threat-Model]]** - Attack vectors and security considerations
+
+### Exploitation Guides
+- **[[SQL Injection|SQL-Injection]]** - Authentication bypass and data extraction
+- **[[Cross-Site Scripting|Cross-Site-Scripting]]** - XSS attack techniques
+- **[[File Upload Attacks|File-Upload-Attacks]]** - File-based vulnerability exploitation
+- **[[Authentication Bypass|Authentication-Bypass]]** - Session and authentication attacks
+- **[[Parameter Pollution|Parameter-Pollution]]** - HTTP parameter manipulation
+- **[[Path Traversal|Path-Traversal]]** - Directory traversal attacks
+- **[[Command Injection|Command-Injection]]** - OS command execution
+
+### Testing & Tools
+- **[[Testing Methodology|Testing-Methodology]]** - Systematic penetration testing approach
+- **[[Tools and Scripts|Tools-and-Scripts]]** - Recommended testing tools
+- **[[Automated Testing|Automated-Testing]]** - Scripted vulnerability testing
+
+## 🏗️ Application Overview
+
+### Technology Stack
+- **Frontend**: React 18 + TypeScript + ShadCN UI + TailwindCSS
+- **Backend**: NestJS + TypeScript + TypeORM
+- **Database**: MySQL 8.0+
+- **Infrastructure**: Docker + Docker Compose
+
+### Core Features
+- **User Authentication**: Registration, login, password management
+- **Social Feed**: Post creation and viewing
+- **File Upload**: Document and image sharing
+- **Admin Panel**: User and content management
+- **Security Info**: In-app vulnerability documentation
+
+### OWASP ASVS Coverage
+This application implements vulnerabilities mapped to:
+- **V2**: Authentication Verification Requirements
+- **V3**: Session Management Verification Requirements
+- **V4**: Access Control Verification Requirements
+- **V5**: Validation, Sanitization and Encoding Requirements
+- **V7**: Error Handling and Logging Requirements
+- **V8**: Data Protection Requirements
+- **V12**: File and Resources Requirements
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Docker and Docker Compose
+- Node.js 18+ (for local development)
+- Git
+
+### Launch the Application
 ```bash
+# Clone the repository
 git clone <repository-url>
 cd hermes-fullstack/weak-website
-```
 
-2. **Start the Application**
-```bash
-# Development mode with hot reload
+# Start with Docker Compose (recommended)
 docker-compose -f docker-compose.dev.yml up --build -d
 
-# Or production mode
-docker-compose up --build -d
+# Access the application
+# Client: http://localhost:8081
+# Server: http://localhost:8080
+# API Docs: http://localhost:8080/api
 ```
 
-3. **Verify Services**
-```bash
-# Check all containers are running
-docker-compose ps
-
-# Expected output:
-# NAME                    STATUS
-# weak-website-client-1   Up
-# weak-website-server-1   Up  
-# weak-website-db-1      Up
-```
-
-### Option 2: Local Development
-
-1. **Start Database**
-```bash
-docker run -d \
-  --name weak-website-db \
-  -e MYSQL_ROOT_PASSWORD=password \
-  -e MYSQL_DATABASE=hermes-weak-website-db \
-  -e MYSQL_USER=user \
-  -e MYSQL_PASSWORD=password \
-  -p 3306:3306 \
-  mysql:latest
-```
-
-2. **Start Backend Server**
-```bash
-cd server
-npm install
-npm run start:dev
-```
-
-3. **Start Frontend Client**
-```bash
-cd client
-npm install
-npm run dev
-```
-
-## 🌐 Access Points
-
-Once the application is running, you can access:
-
-| Service | URL | Description |
-|---------|-----|-------------|
-| **Client Application** | http://localhost:8081 | Main web interface |
-| **API Server** | http://localhost:8080 | REST API endpoints |
-| **API Documentation** | http://localhost:8080/api | Swagger/OpenAPI docs |
-| **Database** | localhost:3306 | MySQL database (internal) |
-
-## 👤 Test Accounts
-
-The application comes with pre-configured test accounts:
-
-### Default Admin Account
+### Test Account
 ```
 Email: admin@test.com
 Password: password123
-Role: admin
 ```
 
-### Default User Account
-```
-Email: user@test.com  
-Password: userpass123
-Role: user
-```
+## 🎯 Learning Objectives
 
-## 🧪 Quick Vulnerability Test
+### For Students
+- **Recognize** common web application vulnerabilities
+- **Understand** attack vectors and exploitation techniques
+- **Practice** secure coding principles through negative examples
+- **Develop** defensive security mindset
 
-### 1. SQL Injection Test
-```bash
-# Test authentication bypass
-curl -X POST http://localhost:8080/auth/login \
-  -H "Content-Type: application/json" \
-  -d '{"email":"admin'\''--","password":"anything"}'
-```
+### For Instructors
+- **Demonstrate** real-world vulnerability examples
+- **Teach** penetration testing methodologies
+- **Illustrate** impact of security misconfigurations
+- **Provide** hands-on security training environment
 
-**Expected Result**: Successful login despite wrong password
+### For Security Professionals
+- **Practice** penetration testing skills
+- **Test** security tools and methodologies
+- **Understand** application security fundamentals
+- **Prepare** for security certifications
 
-### 2. XSS Test
-1. Navigate to http://localhost:8081/login
-2. Login with test credentials
-3. Go to Dashboard and create a post with content: `<script>alert('XSS')</script>`
-4. View the feed to see the alert execute
+## 📖 Educational Context
 
-### 3. File Upload Test
-```bash
-# Upload a test file
-echo '<?php echo "Hello from PHP"; ?>' > test.php
-curl -X POST http://localhost:8080/file/upload \
-  -F "file=@test.php"
+### OWASP Integration
+This application aligns with OWASP educational initiatives:
+- **OWASP ASVS**: Application Security Verification Standard compliance testing
+- **OWASP Top 10**: Common vulnerability pattern demonstrations
+- **OWASP Testing Guide**: Practical testing methodology examples
 
-# Access uploaded file
-curl http://localhost:8080/uploads/test.php
-```
+### Academic Use
+Suitable for:
+- **University Courses**: Computer security, ethical hacking, secure programming
+- **Training Programs**: Corporate security awareness, developer training
+- **Certification Prep**: CEH, OSCP, CISSP preparation
+- **Research**: Security tool testing, vulnerability research
 
-### 4. Path Traversal Test
-```bash
-# Try to access system files
-curl "http://localhost:8080/file/retrieve?path=../../../../etc/passwd"
-```
+## 🛠️ Contributing
 
-## 🛠️ Troubleshooting
+### Documentation
+- Follow GitHub wiki markdown conventions
+- Include practical examples and code snippets
+- Reference specific code locations with line numbers
+- Update cross-references when adding new pages
 
-### Common Issues
+### Code Contributions
+See the **[[Development Guide|Development-Guide]]** for:
+- Code style guidelines
+- Vulnerability implementation standards
+- Testing requirements
+- Pull request process
 
-#### Port Conflicts
-```bash
-# Check if ports are in use
-netstat -tulpn | grep -E ':8080|:8081|:3306'
+## 📞 Support
 
-# Kill processes using required ports
-sudo kill -9 $(lsof -t -i:8080)
-sudo kill -9 $(lsof -t -i:8081)
-sudo kill -9 $(lsof -t -i:3306)
-```
+### Educational Support
+- Review existing wiki documentation
+- Check issue tracker for common problems
+- Consult OWASP ASVS documentation for standards
 
-#### Docker Issues
-```bash
-# Stop all containers
-docker-compose down
+### Technical Issues
+- Verify Docker environment setup
+- Check port availability (8080, 8081, 3306)
+- Review application logs for specific errors
+- Ensure proper network isolation
 
-# Remove containers and volumes
-docker-compose down -v
+## ⚖️ Legal and Ethical Guidelines
 
-# Rebuild with no cache
-docker-compose up --build --force-recreate
-```
+### Responsible Use
+- **Educational Purpose Only**: Use for learning and authorized testing
+- **Isolated Environment**: Never deploy on public or production systems
+- **Respect Privacy**: Do not use real personal information
+- **Follow Laws**: Comply with local cybersecurity and computer crime laws
 
-#### Database Connection Issues
-```bash
-# Check database logs
-docker-compose logs db
-
-# Reset database
-docker-compose down -v
-docker-compose up -d db
-# Wait 30 seconds for initialization
-docker-compose up -d server client
-```
-
-#### Permission Issues (Linux/Mac)
-```bash
-# Fix file permissions
-sudo chown -R $USER:$USER .
-chmod -R 755 .
-```
-
-### Logs and Debugging
-
-#### View Application Logs
-```bash
-# All services
-docker-compose logs -f
-
-# Specific service
-docker-compose logs -f server
-docker-compose logs -f client
-docker-compose logs -f db
-```
-
-#### Access Container Shell
-```bash
-# Server container
-docker-compose exec server bash
-
-# Client container  
-docker-compose exec client sh
-
-# Database container
-docker-compose exec db mysql -u user -p hermes-weak-website-db
-```
-
-### Environment Variables
-
-#### Default Development Configuration
-```bash
-# Database
-DB_HOST=db
-DB_PORT=3306
-DB_USER=user
-DB_PASSWORD=password
-DB_DATABASE=hermes-weak-website-db
-
-# Server
-SERVER_PORT=8080
-JWT_SECRET=hardcoded-secret
-
-# Client
-CLIENT_PORT=8081
-VITE_SERVER_URL=http://localhost:8080
-```
-
-## 📋 Application Features Overview
-
-### Public Features (No Authentication)
-- **Landing Page** (`/`) - Application overview and navigation
-- **User Registration** (`/signup`) - Create new user accounts
-- **User Login** (`/login`) - Authenticate existing users
-- **Public Feed** (`/feed`) - View all posts (vulnerable to XSS)
-- **Security Info** (`/security-info`) - Vulnerability documentation
-- **File Upload** (`/file-upload`) - Upload files (unrestricted)
-
-### Protected Features (Authentication Required)
-- **Dashboard** (`/dashboard`) - User dashboard with post creation
-- **Change Password** (`/change-password`) - Password modification
-- **User Profile** - View and edit profile information
-
-### API Endpoints
-- **Authentication** - `/auth/login`, `/auth/signup`, `/auth/change-password`
-- **Posts** - `/posts/create`, `/posts/all`
-- **File Operations** - `/file/upload`, `/file/download/:filename`, `/file/retrieve`
-- **Users** - `/users/profile`, `/users/create`
-- **Validation** - Various endpoints for testing input validation
-
-## 🔒 Security Features (Intentionally Disabled)
-
-The following security measures are **intentionally disabled** for educational purposes:
-
-### Input Validation
-- ❌ SQL injection protection
-- ❌ XSS prevention
-- ❌ Input sanitization
-- ❌ Parameter validation
-
-### File Security
-- ❌ File type restrictions
-- ❌ File size limits
-- ❌ Path traversal protection
-- ❌ Virus scanning
-
-### Authentication Security
-- ❌ Strong password requirements
-- ❌ Rate limiting
-- ❌ Account lockout
-- ❌ Secure session management
-
-### Error Handling
-- ❌ Generic error messages
-- ❌ Stack trace hiding
-- ❌ Sensitive information protection
-
-## 📚 Next Steps
-
-### For Learning
-1. **Explore the Application** - Navigate through all features to understand functionality
-2. **Read Documentation** - Review [[Vulnerability Overview|Vulnerability-Overview]] for security issues
-3. **Try Basic Exploits** - Start with [[SQL Injection|SQL-Injection]] tutorial
-4. **Advanced Techniques** - Progress to [[Cross-Site Scripting|Cross-Site-Scripting]] and [[File Upload Attacks|File-Upload-Attacks]]
-
-### For Testing
-1. **Manual Testing** - Use browser and curl to test vulnerabilities
-2. **Automated Tools** - Try tools like Burp Suite, OWASP ZAP, or SQLMap
-3. **Custom Scripts** - Develop your own testing scripts
-4. **Methodology** - Follow [[Testing Methodology|Testing-Methodology]] for systematic testing
-
-### For Development
-1. **Code Review** - Examine source code for vulnerability patterns
-2. **Secure Coding** - Study how to fix the implemented vulnerabilities
-3. **Additional Features** - Add new vulnerabilities for practice
-4. **Defensive Measures** - Implement proper security controls
-
-## ⚠️ Important Reminders
-
-### Security Warnings
-- **Isolated Environment Only** - Never deploy on public networks
-- **Educational Purpose** - Use only for learning and authorized testing
-- **Data Protection** - Don't use real personal information
-- **Responsible Disclosure** - Report real vulnerabilities through proper channels
-
-### Best Practices
-- **Document Everything** - Keep notes of your testing activities
-- **Clean Up** - Remove uploaded files and test accounts when done
-- **Stay Updated** - Check for updates to the application and documentation
-- **Share Knowledge** - Contribute to the educational community
+### Ethical Testing
+- **Authorized Testing Only**: Test only systems you own or have permission to test
+- **Responsible Disclosure**: Report real vulnerabilities through proper channels
+- **No Malicious Use**: Do not use these techniques for illegal activities
+- **Document Learning**: Keep records for educational portfolio
 
 ---
 
-**Next**: Continue to [[User Guide|User-Guide]] for detailed feature documentation or jump to [[SQL Injection|SQL-Injection]] to start exploiting vulnerabilities.
+**Remember**: The goal is education and defense. Understanding vulnerabilities helps build more secure applications and better security professionals.
 
-**Need Help?**: Check the [[Troubleshooting|Troubleshooting]] page or review the logs using the commands above.
+## Navigation
+
+**Next**: Start with the **[[Quick Start Guide|Quick-Start-Guide]]** to get the application running, then explore the **[[Vulnerability Overview|Vulnerability-Overview]]** to understand the security issues implemented.
+
+**See Also**: 
+- [[Technical Architecture|Technical-Architecture]] for system design
+- [[User Guide|User-Guide]] for application functionality
+- [[SQL Injection|SQL-Injection]] for hands-on exploitation examples
