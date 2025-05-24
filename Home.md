@@ -1,44 +1,81 @@
-# Weak Website - Security Testing Platform
+# Hermes Fullstack - Educational Cybersecurity Platform
 
 ![Security Warning](https://img.shields.io/badge/⚠️-EDUCATIONAL%20USE%20ONLY-red?style=for-the-badge)
 ![OWASP ASVS](https://img.shields.io/badge/OWASP-ASVS%20Level%201-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-## Welcome to the Weak Website Documentation
+## Welcome to the Hermes Fullstack Documentation
 
-The **Weak Website** is a deliberately vulnerable web application designed for cybersecurity education and penetration testing practice. This wiki provides comprehensive documentation for understanding, deploying, and exploiting the intentional security vulnerabilities.
+**Hermes** is a comprehensive cybersecurity education platform consisting of three integrated components designed for security testing, vulnerability assessment, and hands-on learning. This platform provides a complete ecosystem for understanding, detecting, and exploiting web application vulnerabilities in a controlled educational environment.
 
 ## 🚨 Critical Security Warning
 
-**THIS APPLICATION CONTAINS INTENTIONAL SECURITY VULNERABILITIES**
+**THIS PLATFORM CONTAINS INTENTIONAL SECURITY VULNERABILITIES**
 
 - **DO NOT** deploy in production environments
 - **DO NOT** expose to public networks
 - **USE ONLY** in isolated, controlled environments
 - **INTENDED FOR** educational and training purposes only
 
-## 📚 Documentation Structure
+## 🏗️ Platform Architecture
 
-### Getting Started
-- **[[Quick Start Guide|Quick-Start-Guide]]** - Set up and run the application
-- **[[Installation|Installation]]** - Detailed installation instructions
-- **[[Configuration|Configuration]]** - Environment and deployment configuration
+Hermes consists of three integrated components working together to provide a complete cybersecurity learning experience:
 
-### Architecture & Development
+### 🕷️ WebScanner (Python)
+**Automated Vulnerability Scanner**
+- Comprehensive web application security scanner
+- Automated detection of common vulnerabilities
+- Educational reporting with detailed explanations
+- Plugin-based architecture for extensibility
+- RESTful API for integration
+
+### 🌐 Weak Website (Node.js/React)
+**Deliberately Vulnerable Web Application**
+- Full-stack web application with intentional vulnerabilities
+- OWASP ASVS Level 1 compliance testing platform
+- Educational target for security testing practice
+- Real-world application patterns with security flaws
+
+### 🖥️ GUI (Ionic/React)
+**Unified Security Testing Interface**
+- User-friendly interface for security testing workflows
+- Integration hub for WebScanner and Weak Website
+- Educational dashboards and learning modules
+- Report generation and vulnerability visualization
+
+## 📚 Component Documentation
+
+### WebScanner Documentation
+- **[[WebScanner Overview|WebScanner-Overview]]** - Scanner capabilities and architecture
+- **[[WebScanner User Guide|WebScanner-User-Guide]]** 🚧 - Command-line and API usage
+- **[[WebScanner Installation|WebScanner-Installation]]** 🚧 - Setup and deployment
+- **[[WebScanner Configuration|WebScanner-Configuration]]** 🚧 - Configuration options
+- **[[WebScanner Architecture|WebScanner-Architecture]]** 🚧 - Technical design
+- **[[WebScanner API|WebScanner-API]]** 🚧 - API reference and integration
+- **[[WebScanner Modules|WebScanner-Modules]]** 🚧 - Vulnerability detection modules
+
+### Weak Website Documentation
+- **[[User Guide|User-Guide]]** - Application features and functionality
+- **[[Feature Overview|Feature-Overview]]** - Detailed feature documentation
+- **[[User Workflows|User-Workflows]]** - Common user interaction patterns
 - **[[Technical Architecture|Technical-Architecture]]** - System design and technology stack
 - **[[Database Schema|Database-Schema]]** - Data models and relationships
 - **[[API Reference|API-Reference]]** - RESTful endpoints and Swagger documentation
-- **[[Development Guide|Development-Guide]]** - Contributing and development workflow
 
-### User Documentation
-- **[[User Guide|User-Guide]]** - Application features and functionality
-- **[[User Workflows|User-Workflows]]** - Common user interaction patterns
-- **[[Feature Overview|Feature-Overview]]** - Detailed feature documentation
+### GUI Documentation
+- **[[GUI Overview|GUI-Overview]]** - Interface capabilities and features
+- **[[GUI User Guide|GUI-User-Guide]]** 🚧 - User interface guide
+- **[[GUI Installation|GUI-Installation]]** 🚧 - Setup and deployment
+- **[[GUI Configuration|GUI-Configuration]]** 🚧 - Configuration options
+- **[[GUI Architecture|GUI-Architecture]]** 🚧 - Technical architecture
+- **[[GUI API Integration|GUI-API-Integration]]** 🚧 - Component integration
+- **[[GUI Components|GUI-Components]]** 🚧 - UI component library
 
-### Security & Vulnerabilities
+## 🔒 Security & Vulnerabilities
+
+### Core Security Documentation
 - **[[Vulnerability Overview|Vulnerability-Overview]]** - OWASP ASVS mapping and vulnerability categories
-- **[[Security Architecture|Security-Architecture]]** - Intentional security flaws documentation
-- **[[Threat Model|Threat-Model]]** - Attack vectors and security considerations
+- **[[Security Architecture|Security-Architecture]]** - Intentional security flaws vs. secure design
 
 ### Exploitation Guides
 - **[[SQL Injection|SQL-Injection]]** - Authentication bypass and data extraction
@@ -49,150 +86,204 @@ The **Weak Website** is a deliberately vulnerable web application designed for c
 - **[[Path Traversal|Path-Traversal]]** - Directory traversal attacks
 - **[[Command Injection|Command-Injection]]** - OS command execution
 
-### Testing & Tools
+## 🛠️ Testing & Tools
+
+### Testing Documentation
 - **[[Testing Methodology|Testing-Methodology]]** - Systematic penetration testing approach
-- **[[Tools and Scripts|Tools-and-Scripts]]** - Recommended testing tools
-- **[[Automated Testing|Automated-Testing]]** - Scripted vulnerability testing
+- **[[Tools and Scripts|Tools-and-Scripts]]** - Recommended testing tools and automation
 
-## 🏗️ Application Overview
-
-### Technology Stack
-- **Frontend**: React 18 + TypeScript + ShadCN UI + TailwindCSS
-- **Backend**: NestJS + TypeScript + TypeORM
-- **Database**: MySQL 8.0+
-- **Infrastructure**: Docker + Docker Compose
-
-### Core Features
-- **User Authentication**: Registration, login, password management
-- **Social Feed**: Post creation and viewing
-- **File Upload**: Document and image sharing
-- **Admin Panel**: User and content management
-- **Security Info**: In-app vulnerability documentation
-
-### OWASP ASVS Coverage
-This application implements vulnerabilities mapped to:
-- **V2**: Authentication Verification Requirements
-- **V3**: Session Management Verification Requirements
-- **V4**: Access Control Verification Requirements
-- **V5**: Validation, Sanitization and Encoding Requirements
-- **V7**: Error Handling and Logging Requirements
-- **V8**: Data Protection Requirements
-- **V12**: File and Resources Requirements
+### Configuration & Support
+- **[[Configuration|Configuration]]** - Environment and deployment configuration
+- **[[Troubleshooting|Troubleshooting]]** - Common issues and solutions
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 - Docker and Docker Compose
-- Node.js 18+ (for local development)
+- Python 3.8+ (for WebScanner)
+- Node.js 18+ (for development)
 - Git
 
-### Launch the Application
+### Launch Complete Platform
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd hermes-fullstack/weak-website
+cd hermes-fullstack
 
-# Start with Docker Compose (recommended)
-docker-compose -f docker-compose.dev.yml up --build -d
+# Start all components with Docker Compose
+docker-compose up --build -d
 
-# Access the application
-# Client: http://localhost:8081
-# Server: http://localhost:8080
-# API Docs: http://localhost:8080/api
+# Access components
+# GUI: http://localhost:8080
+# Weak Website Client: http://localhost:8081
+# Weak Website Server: http://localhost:3000
+# WebScanner API: http://localhost:8000
 ```
 
-### Test Account
-```
-Email: admin@test.com
-Password: password123
+### Individual Component Setup
+```bash
+# WebScanner
+cd web-scanner
+python src/main.py https://localhost:8081
+
+# Weak Website
+cd weak-website
+docker-compose -f docker-compose.dev.yml up -d
+
+# GUI
+cd gui
+npm run dev
 ```
 
 ## 🎯 Learning Objectives
 
-### For Students
-- **Recognize** common web application vulnerabilities
-- **Understand** attack vectors and exploitation techniques
-- **Practice** secure coding principles through negative examples
-- **Develop** defensive security mindset
+### Comprehensive Security Education
+This platform provides hands-on experience with:
 
-### For Instructors
-- **Demonstrate** real-world vulnerability examples
-- **Teach** penetration testing methodologies
-- **Illustrate** impact of security misconfigurations
-- **Provide** hands-on security training environment
+#### For Students
+- **Vulnerability Discovery**: Learn to identify security weaknesses
+- **Exploitation Techniques**: Practice safe exploitation methods
+- **Security Tool Usage**: Master industry-standard security tools
+- **Defensive Security**: Understand security from both attack and defense perspectives
 
-### For Security Professionals
-- **Practice** penetration testing skills
-- **Test** security tools and methodologies
-- **Understand** application security fundamentals
-- **Prepare** for security certifications
+#### For Instructors
+- **Practical Demonstrations**: Show real vulnerability examples
+- **Systematic Teaching**: Structured learning progression
+- **Assessment Tools**: Evaluate student security knowledge
+- **Safe Environment**: Controlled testing platform
 
-## 📖 Educational Context
+#### For Security Professionals
+- **Tool Testing**: Evaluate security scanner effectiveness
+- **Methodology Validation**: Test penetration testing approaches
+- **Skill Development**: Practice advanced security techniques
+- **Training Delivery**: Educational platform for team training
 
-### OWASP Integration
-This application aligns with OWASP educational initiatives:
-- **OWASP ASVS**: Application Security Verification Standard compliance testing
-- **OWASP Top 10**: Common vulnerability pattern demonstrations
-- **OWASP Testing Guide**: Practical testing methodology examples
+## 🔄 Component Integration
 
-### Academic Use
-Suitable for:
-- **University Courses**: Computer security, ethical hacking, secure programming
-- **Training Programs**: Corporate security awareness, developer training
-- **Certification Prep**: CEH, OSCP, CISSP preparation
-- **Research**: Security tool testing, vulnerability research
+### Workflow Integration
+```mermaid
+graph TD
+    A[GUI Interface] --> B[Configure Scan Target]
+    B --> C[Weak Website]
+    C --> D[WebScanner Engine]
+    D --> E[Vulnerability Detection]
+    E --> F[Report Generation]
+    F --> G[GUI Visualization]
+    G --> H[Educational Content]
+```
+
+### Educational Flow
+1. **Setup**: Deploy platform components
+2. **Explore**: Use GUI to understand weak website features
+3. **Scan**: Configure WebScanner to test weak website
+4. **Analyze**: Review discovered vulnerabilities
+5. **Learn**: Study exploitation techniques
+6. **Practice**: Perform manual exploitation
+7. **Document**: Generate comprehensive reports
+
+## 🏫 Educational Context
+
+### Academic Integration
+Perfect for:
+- **Computer Science Courses**: Web security, ethical hacking
+- **Cybersecurity Programs**: Hands-on penetration testing
+- **Professional Training**: Corporate security awareness
+- **Certification Preparation**: CEH, OSCP, CISSP
+
+### OWASP Alignment
+- **OWASP ASVS**: Application Security Verification Standard
+- **OWASP Top 10**: Most critical security risks
+- **OWASP Testing Guide**: Systematic testing methodology
+- **OWASP ZAP**: Integration with popular security tools
+
+## 📊 Technology Stack
+
+### WebScanner (Python)
+- **Framework**: FastAPI
+- **HTTP Client**: Requests
+- **Testing**: pytest
+- **Quality**: flake8, black
+
+### Weak Website
+- **Frontend**: React 18 + TypeScript + TailwindCSS
+- **Backend**: NestJS + TypeScript + TypeORM
+- **Database**: MySQL 8.0+
+
+### GUI (Ionic/React)
+- **Framework**: Ionic + React
+- **Language**: TypeScript
+- **Testing**: Cypress (E2E), Jest (Unit)
+- **Build**: Vite
+
+### Infrastructure
+- **Containerization**: Docker + Docker Compose
+- **Development**: Docker Dev environments
+- **Orchestration**: Multi-container deployment
 
 ## 🛠️ Contributing
 
-### Documentation
+### Documentation Standards
 - Follow GitHub wiki markdown conventions
 - Include practical examples and code snippets
-- Reference specific code locations with line numbers
-- Update cross-references when adding new pages
+- Reference specific code locations with file paths and line numbers
+- Maintain cross-references between related pages
 
-### Code Contributions
-See the **[[Development Guide|Development-Guide]]** for:
-- Code style guidelines
-- Vulnerability implementation standards
-- Testing requirements
-- Pull request process
+### Development Guidelines
+- Implement educational vulnerabilities responsibly
+- Include clear security warnings
+- Provide detailed exploitation examples
+- Maintain educational focus in all features
 
-## 📞 Support
+## 📞 Support & Community
 
-### Educational Support
-- Review existing wiki documentation
-- Check issue tracker for common problems
-- Consult OWASP ASVS documentation for standards
+### Getting Help
+1. **Documentation**: Search existing wiki pages
+2. **Issue Tracker**: Check GitHub issues for common problems
+3. **Community**: Engage with educational cybersecurity community
+4. **OWASP Resources**: Leverage OWASP documentation and tools
 
-### Technical Issues
-- Verify Docker environment setup
-- Check port availability (8080, 8081, 3306)
-- Review application logs for specific errors
-- Ensure proper network isolation
+### Reporting Issues
+- Use GitHub issue tracker
+- Provide detailed reproduction steps
+- Include environment information
+- Specify affected component (WebScanner/Weak Website/GUI)
 
 ## ⚖️ Legal and Ethical Guidelines
 
-### Responsible Use
-- **Educational Purpose Only**: Use for learning and authorized testing
+### Responsible Use Principles
+- **Educational Purpose Only**: Use for authorized learning and testing
 - **Isolated Environment**: Never deploy on public or production systems
-- **Respect Privacy**: Do not use real personal information
+- **Respect Privacy**: Use only test data, never real personal information
 - **Follow Laws**: Comply with local cybersecurity and computer crime laws
 
-### Ethical Testing
-- **Authorized Testing Only**: Test only systems you own or have permission to test
+### Ethical Testing Standards
+- **Authorized Testing Only**: Test only systems you own or have explicit permission
 - **Responsible Disclosure**: Report real vulnerabilities through proper channels
-- **No Malicious Use**: Do not use these techniques for illegal activities
-- **Document Learning**: Keep records for educational portfolio
+- **No Malicious Use**: Never use these techniques for illegal activities
+- **Educational Documentation**: Maintain learning records and portfolios
 
 ---
 
-**Remember**: The goal is education and defense. Understanding vulnerabilities helps build more secure applications and better security professionals.
+**Mission**: Hermes empowers cybersecurity education through hands-on learning, combining theoretical knowledge with practical experience in a safe, controlled environment.
 
-## Navigation
+## 🧭 Navigation Guide
 
-**Next**: Start with the **[[Quick Start Guide|Quick-Start-Guide]]** to get the application running, then explore the **[[Vulnerability Overview|Vulnerability-Overview]]** to understand the security issues implemented.
+### Getting Started
+1. **[[Quick Start Guide|Quick-Start-Guide]]** - Platform deployment and setup
+2. **[[Installation|Installation]]** - Detailed installation instructions
+3. **[[WebScanner Overview|WebScanner-Overview]]** - Understand the scanning component
+4. **[[GUI Overview|GUI-Overview]]** - Explore the user interface
 
-**See Also**: 
-- [[Technical Architecture|Technical-Architecture]] for system design
-- [[User Guide|User-Guide]] for application functionality
-- [[SQL Injection|SQL-Injection]] for hands-on exploitation examples
+### Learning Path
+1. **[[Vulnerability Overview|Vulnerability-Overview]]** - Understand security weaknesses
+2. **[[SQL Injection|SQL-Injection]]** - Start with fundamental attacks
+3. **[[Cross-Site Scripting|Cross-Site-Scripting]]** - Client-side vulnerabilities
+4. **[[Testing Methodology|Testing-Methodology]]** - Systematic assessment approach
+
+### Advanced Topics
+- **[[Security Architecture|Security-Architecture]]** - Deep security analysis
+- **[[Tools and Scripts|Tools-and-Scripts]]** - Automation and tooling
+- **[[User Workflows|User-Workflows]]** - Complex testing scenarios
+
+---
+**Legend**: ✅ Complete | 🚧 In Progress | 📋 Planned
