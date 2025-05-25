@@ -67,7 +67,7 @@ Hermes consists of three integrated components working together to provide a com
 - **[[GUI User Guide|GUI-User-Guide]]** - User interface guide
 - **[[GUI Installation|GUI-Installation]]** - Setup and deployment
 - **[[GUI Architecture|GUI-Architecture]]** - Technical architecture
-- **[[GUI API Developer|GUI-API-Developer]]** - Developer documentation
+- **[[GUI API Developer|GUI-Developer]]** - Developer documentation
 
 ## 🔒 Security & Vulnerabilities
 
