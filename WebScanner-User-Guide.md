@@ -47,7 +47,7 @@ Ce projet a été développé par des étudiants de l’école **Epitech** dans 
 
 ---
 
-## 🛠️ Technologies utilisées (selon la page)
+## 🛠️ Technologies utilisées
 
 - Interface claire en **dark mode**
 - Intégration OWASP
