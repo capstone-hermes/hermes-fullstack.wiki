@@ -52,7 +52,5 @@ This documentation section is actively being developed. Check back for comprehen
 - Security testing workflows
 - Integration patterns
 
-## Related Documentation
-- **[[WebScanner Overview|WebScanner-Overview]]** - Web vulnerability scanner documentation
-- **[[Home|Home]]** - Main project documentation
-- **[[Technical Architecture|Technical-Architecture]]** - Overall system architecture
+## Authors 
+- Swann Lagoute
