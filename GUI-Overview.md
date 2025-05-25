@@ -10,11 +10,13 @@ The GUI component serves as a unified interface for security testing and vulnera
 - **Styling**: CSS + Ionic Components
 - **Testing**: Cypress (E2E), Jest (Unit)
 - **Build Tool**: Vite
+- **Package Manager**: npm
 
 ### Key Features
 - **Security Testing Interface**: Unified dashboard for vulnerability scanning
 - **Integration Hub**: Connects WebScanner and Weak Website components
 - **Educational Tools**: Interactive learning modules for cybersecurity concepts
+- **Documentation**: OWASP documentation and helps
 
 
 ## Quick Start
@@ -37,20 +39,21 @@ npm run build
 ### WebScanner Integration
 - **Scan Initiation**: Launch security scans from GUI interface
 - **Real-time Results**: Display scanning progress and results
-- **Report Management**: View and export scanner reports
 
 ### Weak Website Integration
 - **Target Configuration**: Configure weak website as scan target
 - **Vulnerability Visualization**: Display discovered vulnerabilities
 - **Educational Mapping**: Link vulnerabilities to learning materials
 
+### Scanner
+- **Get target information**: get information with URL
+
 ## Coming Soon
 This documentation section is actively being developed. Check back for comprehensive guides covering:
-- Detailed user interface walkthroughs
+- Report maker
 - Advanced configuration options
 - Custom component development
 - Security testing workflows
-- Integration patterns
 
 ## Authors 
 - Swann Lagoute
