@@ -30,8 +30,7 @@
 - **[[GUI Installation|GUI-Installation]]** 
 - **[[GUI Configuration|GUI-Configuration]]** 
 - **[[GUI Architecture|GUI-Architecture]]** 
-- **[[GUI API Integration|GUI-API-Integration]]** 
-- **[[GUI Components|GUI-Components]]** 
+- **[[GUI API Developer|GUI-API-Developer]]** 
 
 ## Security & Vulnerabilities
 - **[[Vulnerability Overview|Vulnerability-Overview]]** 
