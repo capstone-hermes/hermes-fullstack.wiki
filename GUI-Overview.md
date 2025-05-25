@@ -1,59 +1,69 @@
-# GUI Overview
 
-## About the GUI Component
+# 🖥️ GUI Overview
 
-The GUI component serves as a unified interface for security testing and vulnerability assessment across the Hermes fullstack project. Built with modern web technologies, it provides an intuitive interface for both educational and professional security testing scenarios.
+## 📌 About the GUI Component
 
-### Technology Stack
+The **GUI** is the central interface of the Hermes fullstack project, designed to streamline security testing and vulnerability assessment. It combines modern web technologies with a user-friendly experience tailored for both educational and professional use in cybersecurity.
+
+### 🧰 Technology Stack
 - **Frontend Framework**: Ionic + React
 - **Language**: TypeScript
-- **Styling**: CSS + Ionic Components
-- **Testing**: Cypress (E2E), Jest (Unit)
+- **Styling**: CSS with Ionic Components
+- **Testing**: Cypress (E2E), Jest (Unit tests)
 - **Build Tool**: Vite
 - **Package Manager**: npm
 
-### Key Features
-- **Security Testing Interface**: Unified dashboard for vulnerability scanning
-- **Integration Hub**: Connects WebScanner and Weak Website components
-- **Educational Tools**: Interactive learning modules for cybersecurity concepts
-- **Documentation**: OWASP documentation and helps
+### 🚀 Key Features
+- **Unified Security Dashboard**: Launch and monitor vulnerability scans from a single interface.
+- **Modular Integration**: Seamless connectivity with the WebScanner and Weak Website modules.
+- **Interactive Learning**: Tools and modules that support hands-on cybersecurity education.
+- **Built-in References**: Integrated OWASP documentation and contextual help.
 
+---
 
-## Quick Start
+## ⚙️ Quick Start
 
-### Development Mode
+### 🧪 Development Mode
 ```bash
 cd gui
 npm install
 npm run dev
 ```
 
-### Production Build
+### 📦 Production Build
 ```bash
 cd gui
 npm run build
 ```
 
-## Integration with Other Components
+---
 
-### WebScanner Integration
-- **Scan Initiation**: Launch security scans from GUI interface
-- **Real-time Results**: Display scanning progress and results
+## 🔗 Integration with Other Modules
 
-### Weak Website Integration
-- **Target Configuration**: Configure weak website as scan target
-- **Vulnerability Visualization**: Display discovered vulnerabilities
-- **Educational Mapping**: Link vulnerabilities to learning materials
+### 🌐 WebScanner Integration
+- **Launch Scans**: Directly initiate scans via the GUI.
+- **Live Feedback**: View scan progress and results in real-time.
 
-### Scanner
-- **Get target information**: get information with URL
+### 🧪 Weak Website Integration
+- **Target Setup**: Easily configure the Weak Website as a test target.
+- **Results Visualization**: Graphically display detected vulnerabilities.
+- **Learning Support**: Link scan findings to related OWASP and educational resources.
 
-## Coming Soon
-This documentation section is actively being developed. Check back for comprehensive guides covering:
-- Report maker
-- Advanced configuration options
-- Custom component development
-- Security testing workflows
+### 🔍 Scanner Interface
+- **Target Discovery**: Fetch target data using the provided URL.
 
-## Authors 
+---
+
+## 📅 Coming Soon
+
+This section is a work in progress. Planned enhancements include:
+- Automated report generation
+- Advanced configuration and scan customization
+- Component-level development guidelines
+- End-to-end security testing workflows
+
+---
+
+## 👥 Authors
+
 - Swann Lagoute
