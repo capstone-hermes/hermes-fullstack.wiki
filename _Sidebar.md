@@ -29,7 +29,7 @@
 - **[[GUI User Guide|GUI-User-Guide]]** 
 - **[[GUI Installation|GUI-Installation]]** 
 - **[[GUI Architecture|GUI-Architecture]]** 
-- **[[GUI API Developer|GUI-Developer]]** 
+- **[[GUI Developer|GUI-Developer]]** 
 
 ## Security & Vulnerabilities
 - **[[Vulnerability Overview|Vulnerability-Overview]]** 
