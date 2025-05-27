@@ -47,12 +47,9 @@ Hermes consists of three integrated components working together to provide a com
 
 ### WebScanner Documentation
 - **[[WebScanner Overview|WebScanner-Overview]]** - Scanner capabilities and architecture
-- **[[WebScanner User Guide|WebScanner-User-Guide]]** 🚧 - Command-line and API usage
-- **[[WebScanner Installation|WebScanner-Installation]]** 🚧 - Setup and deployment
-- **[[WebScanner Configuration|WebScanner-Configuration]]** 🚧 - Configuration options
-- **[[WebScanner Architecture|WebScanner-Architecture]]** 🚧 - Technical design
-- **[[WebScanner API|WebScanner-API]]** 🚧 - API reference and integration
-- **[[WebScanner Modules|WebScanner-Modules]]** 🚧 - Vulnerability detection modules
+- **[[WebScanner User Guide|WebScanner-User-Guide]]**  - Command-line and API usage
+- **[[WebScanner Installation|WebScanner-Installation]]**  - Setup and deployment
+
 
 ### Weak Website Documentation
 - **[[User Guide|User-Guide]]** - Application features and functionality
