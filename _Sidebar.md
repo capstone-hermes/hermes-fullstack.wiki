@@ -19,10 +19,6 @@
 - **[[WebScanner Overview|WebScanner-Overview]]** 
 - **[[WebScanner User Guide|WebScanner-User-Guide]]** 
 - **[[WebScanner Installation|WebScanner-Installation]]** 
-- **[[WebScanner Configuration|WebScanner-Configuration]]** 
-- **[[WebScanner Architecture|WebScanner-Architecture]]** 
-- **[[WebScanner API|WebScanner-API]]** 
-- **[[WebScanner Modules|WebScanner-Modules]]** 
 
 ### GUI (Security Testing Interface)
 - **[[GUI Overview|GUI-Overview]]** 
