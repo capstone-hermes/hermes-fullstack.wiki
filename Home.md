@@ -81,16 +81,6 @@ Hermes consists of three integrated components working together to provide a com
 - **[[Path Traversal|Path-Traversal]]** - Directory traversal attacks
 - **[[Command Injection|Command-Injection]]** - OS command execution
 
-## 🛠️ Testing & Tools
-
-### Testing Documentation
-- **[[Testing Methodology|Testing-Methodology]]** - Systematic penetration testing approach
-- **[[Tools and Scripts|Tools-and-Scripts]]** - Recommended testing tools and automation
-
-### Configuration & Support
-- **[[Configuration|Configuration]]** - Environment and deployment configuration
-- **[[Troubleshooting|Troubleshooting]]** - Common issues and solutions
-
 ## 🚀 Quick Start
 
 ### Prerequisites
